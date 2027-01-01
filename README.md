@@ -170,3 +170,10 @@ GET /crypto.php?type=crypto&count=100&key=<private-key>
 ```
 
 `count` 1–1000 oralig‘ida. Narx beshta kasr xonasi bilan satr ko‘rinishida qaytariladi. Tashqi provayder mavjudligi kafolatlanmaydi. [API tafsiloti](docs/currency-api.md).
+
+
+## ⭐ Tariflar va Stars
+
+Tariflar bazadagi limit, boshlanish va tugash vaqti bilan boshqariladi. Kod `pre_checkout_query`, `successful_payment` va refund amallarini o‘z ichiga oladi.
+
+Takroriy webhook’larda to‘lovni qayta qo‘shmaslik, payload va summa mosligi hamda atomik balans yangilanishlari qo‘shimcha ishlab chiqishni talab qiladi. [Stars oqimi](docs/stars.md).
