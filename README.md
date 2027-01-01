@@ -191,3 +191,10 @@ Botni o‘chirish tugmasi bazadagi holatni yangilaydi; barcha handlerlar uchun y
 `milliy` foydalanuvchi, balans, tarif va parametrlarni, `panel` admin sozlamalarini saqlaydi. Business ulanishida `akk<chat_id>` savol-javob jadvali yaratiladi. `users.txt` va `emoji.txt` lokal runtime fayllaridir va Git’dan chiqarilgan.
 
 SQL matnlari tarixiy interpolatsiya usulida yozilgan; prepared statement’larga o‘tish va dinamik jadval nomlarini tekshirish hali bajarilmagan. [Baza tavsifi](docs/database.md).
+
+
+## 🌐 Webhook va HTTPS
+
+Webhook faqat `X-Telegram-Bot-Api-Secret-Token` tekshiruvidan keyin ishlaydi. Token, admin yoki secret sozlanmagan bo‘lsa handler so‘rovni rad etadi.
+
+`setWebhook` chaqiruvida HTTPS URL, aynan shu `secret_token` hamda Business va payment update turlarini ko‘rsating. `.env`, `.git`, runtime fayllari va yordamchi PHP fayllarini veb orqali ochmang. [Deploy yo‘riqnomasi](docs/deployment.md).
