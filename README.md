@@ -159,3 +159,14 @@ Savol va javoblar foydalanuvchiga tegishli `akk<chat_id>` jadvalida saqlanadi. S
 AI ikki nomlangan rejimda ko‘rsatiladi, lekin manbada ikkisi ham bitta HTTP adapterdan foydalanadi. `AI_ENDPOINT` bo‘sh bo‘lsa tashqi AI so‘rovi yuborilmaydi. Adapter `savol` parametrini oladi va `{"message":"Javob"}` qaytarishi kutiladi.
 
 Provayderga yuboriladigan matnlar va loglarda URL parametrlarini saqlash siyosatini oldindan belgilang. [Adapter tafsiloti](docs/integrations.md).
+
+
+## 💱 Valyuta API
+
+`crypto.php` `key` parametrini `RATES_API_KEY` bilan tekshiradi. Noto‘g‘ri yoki bo‘sh kalitga HTTP 403 qaytadi. `type=crypto` kripto narxlarini, boshqa qiymat Markaziy bank kurslarini so‘raydi.
+
+```text
+GET /crypto.php?type=crypto&count=100&key=<private-key>
+```
+
+`count` 1–1000 oralig‘ida. Narx beshta kasr xonasi bilan satr ko‘rinishida qaytariladi. Tashqi provayder mavjudligi kafolatlanmaydi. [API tafsiloti](docs/currency-api.md).
