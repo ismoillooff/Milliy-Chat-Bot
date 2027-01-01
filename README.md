@@ -224,3 +224,8 @@ Jonli ishga tushirishdan oldin SQL, callback egasi, Stars idempotentligi, xatoli
 MySQL bazasi va zarur runtime fayllarini maxfiy backup’da saqlang. Tiklashni alohida bazada tekshiring. Repo backup joyi emas; dump, foydalanuvchi identifikatori va payment ma’lumotlarini public issue yoki commit’ga qo‘shmang.
 
 [Backup tartibi](docs/backup.md) · [Muammolar va yechimlar](docs/troubleshooting.md).
+
+
+## 🤝 Hissa qo‘shish
+
+[CONTRIBUTING.md](CONTRIBUTING.md) bo‘yicha kichik va tekshiriladigan o‘zgarish yuboring. Xatolik hisobotida maxfiy qiymatlarni yashiring. Muhim xavfsizlik xabarlarini public issue orqali yubormang.
