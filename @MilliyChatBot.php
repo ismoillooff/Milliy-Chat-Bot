@@ -1,6 +1,7 @@
 <?php
 
 
+require_once __DIR__ . '/bootstrap.php';
 ob_start();
 define('API_KEY', getenv('TELEGRAM_BOT_TOKEN') ?: '');
 
