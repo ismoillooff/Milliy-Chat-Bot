@@ -54,3 +54,17 @@ Ushbu repo foydalanuvchi taqdim etgan uchta PHP faylining moslashtirilgan public
 | Stars | Invoice, successful_payment va admin refund handlerlari |
 | Referral | Taklif havolasi va mukofot sozlamasi |
 | Admin | Statistika, bot holati va referral miqdori |
+
+
+## 🏗 Arxitektura
+
+```text
+Telegram → HTTPS webhook → @MilliyChatBot.php
+                              ├── bootstrap.php → getenv / HTTPS yordamchilari
+                              ├── config.php → MySQL
+                              ├── Telegram Bot API (cURL)
+                              ├── AI_ENDPOINT (ixtiyoriy)
+                              └── RATES_ENDPOINT → crypto.php → kurs provayderlari
+```
+
+Alohida framework, ORM yoki navbat tizimi mavjud emas. Asosiy handler tarixiy monolit tuzilmani saqlaydi.
