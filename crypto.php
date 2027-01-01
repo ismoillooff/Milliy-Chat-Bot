@@ -68,8 +68,8 @@ if(!$key==true){
         }
         $data = [
             'status' => true,
-            'Developer' => "t.me/Jamoldinov707",
-            'Channel' => "t.me/JamoldinovAPI",
+            'Developer' => "t.me/ismoillooff",
+            'Channel' => "t.me/ismoillooff",
             'result' => $data2,
         ];
         echo json_encode($data,200);
@@ -78,8 +78,8 @@ if(!$key==true){
         $json = json_decode(file_get_contents("https://cbu.uz/oz/arkhiv-kursov-valyut/json/"), true);
         $data = [
             'status' => true,
-            'Developer' => "t.me/Jamoldinov707",
-            'Channel' => "t.me/JamoldinovAPI",
+            'Developer' => "t.me/ismoillooff",
+            'Channel' => "t.me/ismoillooff",
             'result' => $json,
         ];
         echo json_encode($data,200);
@@ -88,8 +88,8 @@ if(!$key==true){
 } else {
     $data = [
         'status' => false,
-        'Developer' => "t.me/Jamoldinov707",
-        'Channel' => "t.me/JamoldinovAPI",
+        'Developer' => "t.me/ismoillooff",
+        'Channel' => "t.me/ismoillooff",
         'message' => "Key topilmadi",
         'message_en' => "Key Not Found"
     ];
@@ -130,7 +130,7 @@ if($type == "crypto"){
     }
     $data = [
         'status' => true,
-        'Developer' => "t.me/Jamoldinov707",
+        'Developer' => "t.me/ismoillooff",
         'result' => $data
     ];
     echo json_encode($data,200);
