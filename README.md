@@ -229,3 +229,12 @@ MySQL bazasi va zarur runtime fayllarini maxfiy backup’da saqlang. Tiklashni a
 ## 🤝 Hissa qo‘shish
 
 [CONTRIBUTING.md](CONTRIBUTING.md) bo‘yicha kichik va tekshiriladigan o‘zgarish yuboring. Xatolik hisobotida maxfiy qiymatlarni yashiring. Muhim xavfsizlik xabarlarini public issue orqali yubormang.
+
+
+## 👨‍💻 Dasturchi
+
+**ismoillooff — Hayotbek Ismoilov**
+
+[GitHub](https://github.com/ismoillooff) · [Telegram](https://t.me/ismoillooff) · [Portfolio](https://ismoillooff.uz)
+
+Ushbu public nashrning sozlamalari, aloqa havolalari va hujjatlari `ismoillooff`ga moslashtirilgan. [Manba va foydalanish huquqlari](NOTICE.md).
