@@ -3637,7 +3637,7 @@ if($data == "vqollanman"){
 }
 
 if($text=="/t"){
-    if($chat_id=="$admin" or $chat_id=="0"){
+    if($chat_id=="$admin" or (string)$chat_id === (string)$admin){
        bot("sendMessage",[
         "chat_id"=>$chat_id,
         "text"=>"<b>Test</b>",
@@ -3660,7 +3660,7 @@ $panel = json_encode([
     ]
 ]);
 if($text=="/panel" or $text=="/cancel"){
-    if($chat_id=="$admin" or $chat_id=="0"){
+    if($chat_id=="$admin" or (string)$chat_id === (string)$admin){
        bot("sendMessage",[
         "chat_id"=>$chat_id,
         "text"=>"<b>$test️ Panelga xush kelibsiz</b>",
@@ -3671,7 +3671,7 @@ if($text=="/panel" or $text=="/cancel"){
     mysqli_query($connect, "UPDATE milliy SET step='0' WHERE chat_id='$chat_id'");
 }
 
-if(($text=="/stat") and ($chat_id=="$admin" or $chat_id=="0")){
+if(($text=="/stat") and ($chat_id=="$admin" or (string)$chat_id === (string)$admin)){
     $bizazolar = mysqli_query($connect, "SELECT * FROM milliy WHERE biznesid='0'");
     $bizstat = mysqli_num_rows($bizazolar);
     
@@ -3706,7 +3706,7 @@ if(($text=="/stat") and ($chat_id=="$admin" or $chat_id=="0")){
         'parse_mode'=>'html',
     ]);
 }
-if(($text == "/bot_off") and ($chat_id=="$admin" or $chat_id=="0")){
+if(($text == "/bot_off") and ($chat_id=="$admin" or (string)$chat_id === (string)$admin)){
     bot("sendMessage",[
         "chat_id"=>$chat_id,
         "text"=>"Bot o'chirildi
@@ -3715,7 +3715,7 @@ Bot holati: off",
     ]);
     mysqli_query($connect, "UPDATE panel SET botholati='off' WHERE botadmin='$admin'");
 }
-if(($text == "/bot_on") and ($chat_id=="$admin" or $chat_id=="0")){
+if(($text == "/bot_on") and ($chat_id=="$admin" or (string)$chat_id === (string)$admin)){
     bot("sendMessage",[
         "chat_id"=>$chat_id,
         "text"=>"Bot o'chirildi
@@ -3724,7 +3724,7 @@ Bot holati: on",
     ]);
     mysqli_query($connect, "UPDATE panel SET botholati='on' WHERE botadmin='$admin'");
 }
-if(($text == "/referal") and ($chat_id=="$admin" or $chat_id=="0")){
+if(($text == "/referal") and ($chat_id=="$admin" or (string)$chat_id === (string)$admin)){
     bot("sendMessage",[
         "chat_id"=>$chat_id,
         "text"=>"Referal miqdorini kiriting",
