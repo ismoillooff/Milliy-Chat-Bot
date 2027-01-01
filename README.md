@@ -132,3 +132,16 @@ php tests/bootstrap_test.php
 Botni Telegram Business sozlamalaridagi chatbotlar bo‘limidan ulang. Asosiy kodda bot username’i `MilliyChatBot`; o‘z botingiz username’iga moslang. Ulanishda `business_connection`, xabarlarda `business_message` ishlatiladi.
 
 Botga beriladigan chat huquqlari va shaxsiy ma’lumotlardan foydalanish chegaralarini hisob egasi belgilashi kerak. [Business oqimi](docs/business.md).
+
+
+## ⌨️ Buyruqlar
+
+| Qayerda | Buyruqlar |
+|---|---|
+| Shaxsiy chat | `/start`, `/tarif`, `/stars` |
+| Business chat | `.help`, `.ping`, `.info`, `.settings` |
+| Avtojavob | `.add_message`, `.saved_messages`, `.auto_messages` |
+| Yordamchi | `.ai`, `.gpt`, `.crypto`, `.kurs`, `.emoji`, `.custom`, `.dice` |
+| Admin | `/panel`, `/stat`, `/bot_on`, `/bot_off`, `/referal`, `/tqaytarish` |
+
+Ko‘p Business buyruqlari `#` prefiksini ham qabul qiladi. Callback tugmalari ayrim oqimlarni davom ettiradi.
