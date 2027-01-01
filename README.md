@@ -68,3 +68,19 @@ Telegram → HTTPS webhook → @MilliyChatBot.php
 ```
 
 Alohida framework, ORM yoki navbat tizimi mavjud emas. Asosiy handler tarixiy monolit tuzilmani saqlaydi.
+
+
+## 📁 Tuzilma
+
+```text
+Milliy-Chat-Bot/
+├── @MilliyChatBot.php      Asosiy webhook va handlerlar
+├── config.php              MySQL ulanishi va boshlang‘ich jadvallar
+├── crypto.php              Himoyalangan valyuta JSON adapteri
+├── bootstrap.php           Muhit va HTTP yordamchilari
+├── .env.example            Muhit namunasi
+├── docs/                   Texnik yo‘riqnomalar
+├── scripts/                Tekshirish buyruqlari
+├── tests/                  Izolyatsiyalangan tekshiruvlar
+└── .github/                CI va murojaat shablonlari
+```
