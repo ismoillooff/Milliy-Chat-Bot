@@ -505,7 +505,7 @@ function console($text){
 }
 function console2($text){
     bot('sendMessage',[
-        'chat_id'=>"0",
+        'chat_id'=>(int)milliy_env('TELEGRAM_LOG_CHAT_ID', milliy_env('TELEGRAM_ADMIN_ID')),
         'text'=>"$text",
         'parse_mode'=>"html",
     ]);
