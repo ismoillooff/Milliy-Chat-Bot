@@ -145,3 +145,10 @@ Botga beriladigan chat huquqlari va shaxsiy ma’lumotlardan foydalanish chegara
 | Admin | `/panel`, `/stat`, `/bot_on`, `/bot_off`, `/referal`, `/tqaytarish` |
 
 Ko‘p Business buyruqlari `#` prefiksini ham qabul qiladi. Callback tugmalari ayrim oqimlarni davom ettiradi.
+
+
+## 💬 Avtojavoblar
+
+Savol va javoblar foydalanuvchiga tegishli `akk<chat_id>` jadvalida saqlanadi. Savol matni bo‘yicha mos yozuvlar qidiriladi; bir nechta javob yuborilishi mumkin. Reply va typing holati bazadagi sozlamalarga bog‘liq.
+
+[Avtojavoblar bo‘yicha batafsil](docs/autoreplies.md).
