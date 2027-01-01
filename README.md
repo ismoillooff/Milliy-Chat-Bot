@@ -1,0 +1,18 @@
+<div align="center">
+
+# MILLIY CHAT BOT
+
+### Telegram Business · Avtojavob · AI yordamchi · Stars · Admin panel
+
+**PHP va MySQL asosidagi Telegram Business chatbot loyihasi**
+
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Business-26A5E4?logo=telegram&logoColor=white)
+![Mode](https://img.shields.io/badge/Mode-webhook-1EB53A)
+
+[Manba kodi](https://github.com/ismoillooff/Milliy-Chat-Bot) · [Dasturchi](https://t.me/ismoillooff) · [Portfolio](https://ismoillooff.uz)
+
+</div>
+
+---
