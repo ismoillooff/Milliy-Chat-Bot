@@ -3732,7 +3732,7 @@ if(($text == "/referal") and ($chat_id=="$admin" or $chat_id=="0")){
     ]);
         mysqli_query($connect, "UPDATE milliy SET step='ref' WHERE chat_id='$chat_id'");
 }
-if($step == "ref" and $text!="/cancel"){
+if($step == "ref" and $text!="/cancel" and (string)$chat_id === (string)$admin){
         bot("sendMessage",[
             "chat_id"=>$chat_id,
             "text"=>"Qabul qilindi $text \$SHIBA",
