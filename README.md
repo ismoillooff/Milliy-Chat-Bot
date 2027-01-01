@@ -96,3 +96,17 @@ Milliy-Chat-Bot/
 | Tarmoq | HTTPS webhook, Telegram API’ga chiqish |
 | PHP sozlamasi | Ixtiyoriy adapterlar uchun `allow_url_fopen=On` |
 | Telegram | Bot tokeni va Business ulanish huquqlari |
+
+
+## 🚀 O‘rnatish
+
+```bash
+git clone https://github.com/ismoillooff/Milliy-Chat-Bot.git
+cd Milliy-Chat-Bot
+cp .env.example .env
+# Qiymatlarni to‘ldiring va server jarayoniga eksport qiling.
+bash scripts/lint.sh
+php tests/bootstrap_test.php
+```
+
+`.env` avtomatik yuklanmaydi. PHP-FPM pool yoki hosting panelida o‘zgaruvchilarni sozlang. Baza va foydalanuvchini oldindan yarating. `config.php` boshlang‘ich jadvallarni yaratadi.
