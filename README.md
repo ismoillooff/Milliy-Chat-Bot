@@ -84,3 +84,15 @@ Milliy-Chat-Bot/
 ├── tests/                  Izolyatsiyalangan tekshiruvlar
 └── .github/                CI va murojaat shablonlari
 ```
+
+
+## 🧰 Texnologiyalar va talablar
+
+| Komponent | Talab |
+|---|---|
+| PHP | 8.2+ tekshiruv maqsadi; to‘liq runtime mosligi tasdiqlanmagan |
+| Kengaytmalar | cURL, mysqli, JSON, OpenSSL |
+| Baza | MySQL yoki mos MariaDB, `utf8mb4` |
+| Tarmoq | HTTPS webhook, Telegram API’ga chiqish |
+| PHP sozlamasi | Ixtiyoriy adapterlar uchun `allow_url_fopen=On` |
+| Telegram | Bot tokeni va Business ulanish huquqlari |
