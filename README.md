@@ -38,3 +38,19 @@ Ushbu repo foydalanuvchi taqdim etgan uchta PHP faylining moslashtirilgan public
 - [API](#-valyuta-api)
 - [Tekshiruv](#-tekshiruv)
 - [Aloqa](#-dasturchi)
+
+
+## ✨ Imkoniyatlar
+
+| Qism | Koddagi vazifa |
+|---|---|
+| Telegram Business | Ulanish, uzilish va Business xabarlarini qabul qilish |
+| Avtojavob | Savol-javob qo‘shish, ko‘rish va tahrirlash |
+| AI | Sozlanadigan HTTP provayder orqali yordamchi javoblar |
+| Sozlamalar | Reply, typing, AI va akkaunt buyruqlarini yoqish/o‘chirish |
+| Xabar hodisalari | Tahrirlangan va o‘chirilgan xabarlarga bildirishnoma |
+| Valyuta | Kripto va Markaziy bank kurslari uchun JSON adapter |
+| Tarif | Oddiy, yulduzli va VIP holatlari, limit va muddatlar |
+| Stars | Invoice, successful_payment va admin refund handlerlari |
+| Referral | Taklif havolasi va mukofot sozlamasi |
+| Admin | Statistika, bot holati va referral miqdori |
