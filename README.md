@@ -177,3 +177,10 @@ GET /crypto.php?type=crypto&count=100&key=<private-key>
 Tariflar bazadagi limit, boshlanish va tugash vaqti bilan boshqariladi. Kod `pre_checkout_query`, `successful_payment` va refund amallarini o‘z ichiga oladi.
 
 Takroriy webhook’larda to‘lovni qayta qo‘shmaslik, payload va summa mosligi hamda atomik balans yangilanishlari qo‘shimcha ishlab chiqishni talab qiladi. [Stars oqimi](docs/stars.md).
+
+
+## 🛠 Admin panel
+
+`TELEGRAM_ADMIN_ID` orqali boshqariladi. Eski qo‘shimcha admin identifikatori olib tashlangan. `/panel` klaviaturasi statistika, bot holati va referral sozlamalarini ochadi.
+
+Botni o‘chirish tugmasi bazadagi holatni yangilaydi; barcha handlerlar uchun yagona global blok mavjudligi tasdiqlanmagan. [Admin yo‘riqnomasi](docs/admin.md).
