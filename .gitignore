@@ -1,0 +1,13 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+# Runtime data
+users.txt
+emoji.txt
+*.log
+*.sql.gz
+*.sql.zip
+/vendor/
+/node_modules/
+.DS_Store
