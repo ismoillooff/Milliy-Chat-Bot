@@ -210,3 +210,10 @@ python3 scripts/check_public.py
 ```
 
 CI PHP 8.2 va 8.3’da sintaksis va izolyatsiyalangan testlarni bajaradi. Testlar jonli Telegram, MySQL yoki to‘lov hisobidan foydalanmaydi. Bu tekshiruvlar to‘liq Business integratsion sinovini almashtirmaydi.
+
+
+## 🔐 Xavfsizlik va maxfiylik
+
+Tokenlar va parollar Git tarixiga kiritilmaydi. Boshlang‘ich manbadagi maxfiy qiymatlarni ishlatishdan oldin yangilang. Webhook secret tekshiruvi va valyuta kaliti tekshiruvi qo‘shilgan.
+
+Jonli ishga tushirishdan oldin SQL, callback egasi, Stars idempotentligi, xatoliklar va ruxsatlar tekshiruvi zarur. [SECURITY.md](SECURITY.md) va [cheklovlar](docs/limitations.md).
