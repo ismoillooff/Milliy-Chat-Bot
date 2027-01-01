@@ -7,7 +7,15 @@ define('API_KEY', getenv('TELEGRAM_BOT_TOKEN') ?: '');
 
 $admin = (int)(getenv('TELEGRAM_ADMIN_ID') ?: 0);
 
-require ("config.php");
+if (!milliy_webhook_authorized(milliy_env('WEBHOOK_SECRET'), $_SERVER['HTTP_X_TELEGRAM_BOT_API_SECRET_TOKEN'] ?? '')) {
+    http_response_code(403);
+    exit('Forbidden');
+}
+if (API_KEY === '' || $admin <= 0) {
+    http_response_code(503);
+    exit('Bot configuration missing');
+}
+require __DIR__ . '/config.php';
 
 function bot($method,$datas=[]){
     $url = "https://api.telegram.org/bot".API_KEY."/".$method;
