@@ -12,7 +12,7 @@ if($connect){
  echo "Ulanmadi.";
 }
 
-mysqli_query($connect," create table milliy(
+mysqli_query($connect," CREATE TABLE IF NOT EXISTS milliy(
 id int(12) auto_increment primary key,
 chat_id varchar(12),
 step varchar(100),
@@ -41,7 +41,7 @@ tariftugashkuni int(1),
 akkbuyruqlari int(1)
 )");
 
-mysqli_query($connect," create table panel(
+mysqli_query($connect," CREATE TABLE IF NOT EXISTS panel(
 id int(20) auto_increment primary key,
 botadmin varchar(100),
 botholati varchar(100),
