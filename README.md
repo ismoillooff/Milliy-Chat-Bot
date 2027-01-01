@@ -152,3 +152,10 @@ Ko‘p Business buyruqlari `#` prefiksini ham qabul qiladi. Callback tugmalari a
 Savol va javoblar foydalanuvchiga tegishli `akk<chat_id>` jadvalida saqlanadi. Savol matni bo‘yicha mos yozuvlar qidiriladi; bir nechta javob yuborilishi mumkin. Reply va typing holati bazadagi sozlamalarga bog‘liq.
 
 [Avtojavoblar bo‘yicha batafsil](docs/autoreplies.md).
+
+
+## 🧠 AI integratsiyasi
+
+AI ikki nomlangan rejimda ko‘rsatiladi, lekin manbada ikkisi ham bitta HTTP adapterdan foydalanadi. `AI_ENDPOINT` bo‘sh bo‘lsa tashqi AI so‘rovi yuborilmaydi. Adapter `savol` parametrini oladi va `{"message":"Javob"}` qaytarishi kutiladi.
+
+Provayderga yuboriladigan matnlar va loglarda URL parametrlarini saqlash siyosatini oldindan belgilang. [Adapter tafsiloti](docs/integrations.md).
