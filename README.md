@@ -184,3 +184,10 @@ Takroriy webhook’larda to‘lovni qayta qo‘shmaslik, payload va summa moslig
 `TELEGRAM_ADMIN_ID` orqali boshqariladi. Eski qo‘shimcha admin identifikatori olib tashlangan. `/panel` klaviaturasi statistika, bot holati va referral sozlamalarini ochadi.
 
 Botni o‘chirish tugmasi bazadagi holatni yangilaydi; barcha handlerlar uchun yagona global blok mavjudligi tasdiqlanmagan. [Admin yo‘riqnomasi](docs/admin.md).
+
+
+## 🗄 Ma’lumotlar bazasi
+
+`milliy` foydalanuvchi, balans, tarif va parametrlarni, `panel` admin sozlamalarini saqlaydi. Business ulanishida `akk<chat_id>` savol-javob jadvali yaratiladi. `users.txt` va `emoji.txt` lokal runtime fayllaridir va Git’dan chiqarilgan.
+
+SQL matnlari tarixiy interpolatsiya usulida yozilgan; prepared statement’larga o‘tish va dinamik jadval nomlarini tekshirish hali bajarilmagan. [Baza tavsifi](docs/database.md).
