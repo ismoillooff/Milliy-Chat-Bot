@@ -125,3 +125,10 @@ php tests/bootstrap_test.php
 | `RATES_ENDPOINT` | Joylashtirilgan `crypto.php` HTTPS manzili |
 | `RATES_API_KEY` | Valyuta adapterining maxfiy kaliti |
 | `CRYPTO_PROVIDER_URL` | Mos JSON qaytaradigan kripto provayder |
+
+
+## 🤖 Telegram Business
+
+Botni Telegram Business sozlamalaridagi chatbotlar bo‘limidan ulang. Asosiy kodda bot username’i `MilliyChatBot`; o‘z botingiz username’iga moslang. Ulanishda `business_connection`, xabarlarda `business_message` ishlatiladi.
+
+Botga beriladigan chat huquqlari va shaxsiy ma’lumotlardan foydalanish chegaralarini hisob egasi belgilashi kerak. [Business oqimi](docs/business.md).
