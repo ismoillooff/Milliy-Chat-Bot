@@ -3718,7 +3718,7 @@ Bot holati: off",
 if(($text == "/bot_on") and ($chat_id=="$admin" or (string)$chat_id === (string)$admin)){
     bot("sendMessage",[
         "chat_id"=>$chat_id,
-        "text"=>"Bot o'chirildi
+        "text"=>"Bot yoqildi
 
 Bot holati: on",
     ]);
