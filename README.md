@@ -16,3 +16,10 @@
 </div>
 
 ---
+
+
+## 📖 Loyiha haqida
+
+**Milliy Chat Bot** Telegram Business akkauntiga ulangan bot orqali savol-javoblar, yordamchi buyruqlar, AI so‘rovlari va foydalanuvchi sozlamalarini boshqaradi. Xabarlar PHP webhook orqali olinadi, holat MySQL’da saqlanadi.
+
+Ushbu repo foydalanuvchi taqdim etgan uchta PHP faylining moslashtirilgan public nashridir. Integratsiyalar, Stars va Business oqimlarining jonli ishlashi alohida sinovdan o‘tkazilishi kerak.
