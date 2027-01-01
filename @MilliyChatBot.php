@@ -182,7 +182,7 @@ $botdelusername = $update->my_chat_member->chat->username;
 $ispremium = $message->from->is_premium;
 $webappname = $message->write_access_allowed->web_app_name;
 $phonenumber = $message->contact->phone_number;
-$azo = file_get_contents("users.txt");
+$azo = (is_file(__DIR__ . "/users.txt") ? file_get_contents(__DIR__ . "/users.txt") : "");
 $kanal = "
 @ismoillooff";
 
