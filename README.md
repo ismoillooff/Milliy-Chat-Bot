@@ -198,3 +198,15 @@ SQL matnlari tarixiy interpolatsiya usulida yozilgan; prepared statement’larga
 Webhook faqat `X-Telegram-Bot-Api-Secret-Token` tekshiruvidan keyin ishlaydi. Token, admin yoki secret sozlanmagan bo‘lsa handler so‘rovni rad etadi.
 
 `setWebhook` chaqiruvida HTTPS URL, aynan shu `secret_token` hamda Business va payment update turlarini ko‘rsating. `.env`, `.git`, runtime fayllari va yordamchi PHP fayllarini veb orqali ochmang. [Deploy yo‘riqnomasi](docs/deployment.md).
+
+
+## ✅ Tekshiruv
+
+```bash
+bash scripts/lint.sh
+php tests/bootstrap_test.php
+php tests/currency_auth_test.php
+python3 scripts/check_public.py
+```
+
+CI PHP 8.2 va 8.3’da sintaksis va izolyatsiyalangan testlarni bajaradi. Testlar jonli Telegram, MySQL yoki to‘lov hisobidan foydalanmaydi. Bu tekshiruvlar to‘liq Business integratsion sinovini almashtirmaydi.
