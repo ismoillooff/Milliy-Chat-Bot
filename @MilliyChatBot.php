@@ -584,11 +584,11 @@ if($vipgptm == 1 and $bmessage_text != ".help" and $bmessage_text != ".ping" and
     }
     
     if($chatgptm == 0){
-        $echo = file_get_contents("https://asti.uz/gpt/chat.php?savol=".urlencode($bmessage_text)."");
+        $echo = milliy_ai($bmessage_text);
         $datay = json_decode($echo, true);
         $javob = $datay['message'];
     }elseif($chatgptm == 1){
-        $echo = file_get_contents("https://asti.uz/gpt/chat.php?savol=".urlencode($bmessage_text)."");
+        $echo = milliy_ai($bmessage_text);
         $datay = json_decode($echo, true);
         $javob = $datay['message'];
     }
@@ -817,12 +817,12 @@ if(preg_match("/\.ai/i", $bmessage_text) or preg_match("/\#ai/i", $bmessage_text
         $texte = explode("#gpt ", $bmessage_text)[1];
     }
     if(($chatgptm == 0) and ($datee-$datem2>3)){
-        $echo = file_get_contents("https://asti.uz/gpt/chat.php?savol=".urlencode($texte)."");
+        $echo = milliy_ai($texte);
         $datay = json_decode($echo, true);
         $javob = $datay['message'];
         $floop = 4;
     }elseif(($chatgptm == 1) and ($datee-$datem2>3)){
-        $echo = file_get_contents("https://asti.uz/gpt/chat.php?savol=".urlencode($texte)."");
+        $echo = milliy_ai($texte);
         $datay = json_decode($echo, true);
         $javob = $datay['message'];
         $floop = 4;
@@ -1037,7 +1037,7 @@ if(isset($delbmessage)){
 
 
 if($bmessage_text==".crypto" or $bmessage_text=="#crypto" or $bmessage_text==".kurs" or $bmessage_text=="#kurs"){
-    $json3=json_decode(file_get_contents("https://asti.uz/MilliyChatBot/crypto.php?type=crypto"),1);
+    $json3=json_decode(milliy_rates(),1);
 
 $echobtc = round($json3['result'][0]['price'], 2);
 $echoeth = round($json3['result'][1]['price'], 2);
@@ -1161,7 +1161,7 @@ $echoltc = round($json3['result'][6]['price'], 2);
 
 if($data == "crypto_refresh"){
     if(($datee-$datecm)>=60){
-        $json3=json_decode(file_get_contents("https://asti.uz/MilliyChatBot/crypto.php?type=crypto"),1);
+        $json3=json_decode(milliy_rates(),1);
 
 $echobtc = round($json3['result'][0]['price'], 2);
 $echoeth = round($json3['result'][1]['price'], 2);
@@ -3213,7 +3213,7 @@ if(preg_match("/yulduzi/i", $data)){
                 [['text'=>"🔙 Back",'callback_data'=>"yulduzorqagapay"]],
             ]
         ]),
-        'photo_url'=>"https://asti.uz/MilliyChatBot/img2.jpg",
+        'photo_url'=>"https://example.com/milliy-chat-banner.jpg",
     ]);
 }
 if(preg_match("/\/stars/i", $text)){
@@ -3340,7 +3340,7 @@ if(preg_match("/vipi/i", $data)){
                 [['text'=>"🔙 Back",'callback_data'=>"viporqagapay"]],
             ]
         ]),
-        'photo_url'=>"https://asti.uz/MilliyChatBot/img2.jpg",
+        'photo_url'=>"https://example.com/milliy-chat-banner.jpg",
     ]);
 }
 if(preg_match("/\/start bizChat/i", $text) and ($date-$datem>5)){
@@ -3402,7 +3402,7 @@ if(preg_match("/toldi/i", $data)){
                 [['text'=>"🔙 Back",'callback_data'=>"toldr2"]],
             ]
         ]),
-        'photo_url'=>"https://asti.uz/MilliyChatBot/img2.jpg",
+        'photo_url'=>"https://example.com/milliy-chat-banner.jpg",
     ]);
 }
 
