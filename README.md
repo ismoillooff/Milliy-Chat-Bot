@@ -217,3 +217,10 @@ CI PHP 8.2 va 8.3’da sintaksis va izolyatsiyalangan testlarni bajaradi. Testla
 Tokenlar va parollar Git tarixiga kiritilmaydi. Boshlang‘ich manbadagi maxfiy qiymatlarni ishlatishdan oldin yangilang. Webhook secret tekshiruvi va valyuta kaliti tekshiruvi qo‘shilgan.
 
 Jonli ishga tushirishdan oldin SQL, callback egasi, Stars idempotentligi, xatoliklar va ruxsatlar tekshiruvi zarur. [SECURITY.md](SECURITY.md) va [cheklovlar](docs/limitations.md).
+
+
+## 💾 Backup va xizmat
+
+MySQL bazasi va zarur runtime fayllarini maxfiy backup’da saqlang. Tiklashni alohida bazada tekshiring. Repo backup joyi emas; dump, foydalanuvchi identifikatori va payment ma’lumotlarini public issue yoki commit’ga qo‘shmang.
+
+[Backup tartibi](docs/backup.md) · [Muammolar va yechimlar](docs/troubleshooting.md).
