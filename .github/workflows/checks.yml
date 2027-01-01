@@ -1,0 +1,21 @@
+name: PHP checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.2', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: curl, mysqli
+          coverage: none
+      - run: bash scripts/lint.sh
+      - run: php tests/bootstrap_test.php
+      - run: php tests/currency_auth_test.php
+      - run: python3 scripts/check_public.py
