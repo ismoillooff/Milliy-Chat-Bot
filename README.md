@@ -110,3 +110,18 @@ php tests/bootstrap_test.php
 ```
 
 `.env` avtomatik yuklanmaydi. PHP-FPM pool yoki hosting panelida o‘zgaruvchilarni sozlang. Baza va foydalanuvchini oldindan yarating. `config.php` boshlang‘ich jadvallarni yaratadi.
+
+
+## ⚙️ Muhit
+
+| O‘zgaruvchi | Vazifa |
+|---|---|
+| `TELEGRAM_BOT_TOKEN` | Bot tokeni |
+| `TELEGRAM_ADMIN_ID` | Yagona asosiy admin ID |
+| `TELEGRAM_LOG_CHAT_ID` | Diagnostika manzili; bo‘sh bo‘lsa admin |
+| `WEBHOOK_SECRET` | Telegram secret header qiymati; majburiy |
+| `DB_SERVER`, `DB_USERNAME`, `DB_PASSWORD`, `DB_NAME` | MySQL konfiguratsiyasi |
+| `AI_ENDPOINT` | `savol` parametrini oladigan ixtiyoriy HTTPS adapter |
+| `RATES_ENDPOINT` | Joylashtirilgan `crypto.php` HTTPS manzili |
+| `RATES_API_KEY` | Valyuta adapterining maxfiy kaliti |
+| `CRYPTO_PROVIDER_URL` | Mos JSON qaytaradigan kripto provayder |
